@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý danh sách sản phẩm</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <div class="container mt-4">
+        <div class="bg-primary text-white p-4 rounded-top">
+            <h3 class="fw-bold mb-1">QUAN LY DANH MUC SAN PHAM</h3>
+            <p class="mb-0 small text-white-50">GIAO DIEN NHAP LIEU HIEN THI MOT CACH TRUC QUAN RO RANG.</p>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold text-dark">Them san pham moi</h5>
+                        <p class="text-muted small mb-4">Nhap day du thong tin de them san pham vao danh sach</p>
+                        
+                        <form id="productForm">
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small">Ten san pHAM</label>
+                                <input type="text" class="form-control form-control-sm" id="name" placeholder="Nhập tên sản phẩm">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small">Danh MUC</label>
+                                <select class="form-select form-select-sm" id="category">
+                                    <option value="" selected disabled>-- Chon danh muc --</option>
+                                    <option value="Điện thoại">dien thoai</option>
+                                    <option value="Máy tính bảng">May tinh bang</option>
+                                    <option value="Phụ kiện">Phu kien</option>
+                                    <option value="Laptop">Laptop</option>
+                                    <option value="Tai nghe">Tai nghe</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold small">Gia</label>
+                                <input type="text" class="form-control form-control-sm" id="price" placeholder="Nhập giá">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label fw-semibold small">Trang thai con hang</label>
+                                <select class="form-select form-select-sm" id="status">
+                                    <option value="Còn hàng" selected>Con hang</option>
+                                    <option value="Hết hàng">Het hang</option>
+                                </select>
+                            </div>
+                            
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-primary btn-sm flex-grow-1 fw-semibold py-2">Them san pham</button>
+                                <button type="reset" class="btn btn-outline-secondary btn-sm flex-grow-1 fw-semibold py-2">Lam moi form</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8">
+                <div class="card shadow-sm border-0 h-100">
+                    <div class="card-body p-4">
+                        <h5 class="fw-bold text-dark">Danh sach san pham</h5>
+                        <p class="text-muted small mb-4">danh sach san pham mau dc hien thi tu he thong</p>
+                        
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle">
+                                <thead>
+                                    <tr class="text-muted small fw-bold">
+                                        <th scope="col" style="width: 20%;">STT</th>
+                                        <th scope="col" style="width: 20%;">TÊN SẢN PHẨM</th>
+                                        <th scope="col" style="width: 20%;">DANH MỤC</th>
+                                        <th scope="col" style="width: 20%;">GIÁ</th>
+                                        <th scope="col" style="width: 20%;">TRANG THAI</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="productTableBody">
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

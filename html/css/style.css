@@ -1,0 +1,43 @@
+body {
+    background-color: #f8f9fa;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.bg-primary {
+    background-color: blue; 
+}
+
+.table th {
+    border-bottom: 2px solid #e2e8f0;
+    font-size: 0.75rem;
+    color: #4a5568;
+}
+
+.table td {
+    font-size: 0.85rem;
+    color: #2d3748;
+    padding: 1rem 0.5rem;
+}
+
+.custom-badge-success {
+    background-color: #c6f6d5;
+    color: #22543d;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.custom-badge-danger {
+    background-color: #fed7d7;
+    color: #822727;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Card custom */
+.card {
+    border-radius: 8px;
+}
